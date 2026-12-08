@@ -13,6 +13,9 @@ payload:
   - "bandbbs.cn"
   - "hacksnation.com"
   - "real-debrid.com"
+  - "h5p.com"
+  - "h5p.io"
+
   - "+.hostevaluate.com"
   - "+.hacker101.com"
   - "+.hackerone.com"
@@ -27,4 +30,6 @@ payload:
   - "+.freemdict.com"
   - "+.bandbbs.cn"
   - "+.hacksnation.com"
-  - "+real-debrid.com"
+  - "+.real-debrid.com"
+  - "+.h5p.com"
+  - "+.h5p.io"
